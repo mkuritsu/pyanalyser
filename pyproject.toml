@@ -1,0 +1,17 @@
+[project]
+name = "ssof-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pytest>=9.0.2",
+]
+
+[tool.basedpyright]
+pythonVersion = "3.11"
+reportImplicitOverride = "none"
+reportExplicitAny = "none"
+
+[tool.ruff]
+line-length = 150

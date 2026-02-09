@@ -1,0 +1,37 @@
+[
+    {
+        "vulnerability": "Code Execution",
+        "sources": ["input", "argv", "getenv"],
+        "sanitizers": ["int", "float", "quote"],
+        "sinks": ["system","popen","eval", "exec", "compile"],
+        "implicit": "yes"
+    },
+    {
+        "vulnerability": "SQL Injection",
+        "sources": ["input", "GET", "POST", "COOKIES"],
+        "sanitizers": ["escape", "quote_plus"],
+        "sinks": ["execute", "raw", "executemany"],
+        "implicit": "yes"
+    },
+    {
+        "vulnerability": "Path Traversal",
+        "sources": ["input", "argv"],
+        "sanitizers": ["basename", "normpath", "realpath"],
+        "sinks": ["open", "read", "write", "remove", "unlink"],
+        "implicit": "yes"
+    },
+    {
+        "vulnerability": "Unsafe Deserialization",
+        "sources": ["input", "data"],
+        "sanitizers": ["safe_load"],
+        "sinks": ["loads", "load"],
+        "implicit": "yes"
+    },
+    {
+        "vulnerability": "DoS",
+        "sources": ["input"],
+        "sanitizers": [],
+        "sinks": ["sleep", "range", "repeat"],
+        "implicit": "yes"
+    }
+]

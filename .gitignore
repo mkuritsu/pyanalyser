@@ -1,0 +1,6 @@
+/.direnv/
+/.venv/
+__pycache__
+output/*
+ARCHITECTURE.md
+output.json
